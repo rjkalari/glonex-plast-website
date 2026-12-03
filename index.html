@@ -13,23 +13,24 @@
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-<header class="nav" id="top">
+<header class="nav">
   <div class="wrap nav-in">
-    <a href="#top" class="brand"><img src="img/logo.jpg" alt="Glonex Plast - Entrust Quality"></a>
+    <a href="index.html" class="brand"><img src="img/logo.jpg" alt="Glonex Plast - Entrust Quality"></a>
     <nav class="links" id="links">
-      <a href="#about">About</a>
-      <a href="#brands">Brands</a>
-      <a href="#products">Products</a>
-      <a href="#plant">Manufacturing</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" class="on" aria-current="page">Home</a>
+      <a href="about.html">About Us</a>
+      <div class="dd">
+        <a href="products.html" class="dd-btn">Products <span class="caret">▾</span></a>
+        <div class="dd-menu"><a href="products.html" class="all"><b>All products</b></a><a href="glow-agri.html"><i style="background:#0f7d74"></i>Glow-Agri<small>Agriculture Piping</small></a><a href="glow-drain.html"><i style="background:#2b3990"></i>Glow Drain<small>SWR Drainage Pipe Solutions</small></a><a href="glow-aqua.html"><i style="background:#1b8fd2"></i>Glow-Aqua<small>CPVC Plumbing Pipes Solutions</small></a><a href="glow-well.html"><i style="background:#5b2c83"></i>Glow-Well<small>U-PVC Casing Pipes for Borewell</small></a><a href="upvc-plumbing.html"><i style="background:#e8641b"></i>U-PVC Plumbing<small>U-PVC Plumbing Pipes</small></a></div>
+      </div>
+      <a href="manufacturing.html">Manufacturing</a>
+      <a href="contact.html">Contact</a>
     </nav>
     <a class="btn btn-wa sm nav-cta" data-wa="General enquiry" href="#"><svg class="wa-ico"><use href="#wa"/></svg>WhatsApp</a>
     <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </header>
-
-<!-- HERO -->
+<main>
 <section class="hero">
   <div class="wrap hero-in">
     <div class="hero-copy">
@@ -37,14 +38,11 @@
       <h1>Pipes, fittings &amp; valves that move water <span class="hl">from factory to farm, home and city.</span></h1>
       <p class="lead">Glonex Plast (India) Pvt Ltd manufactures Agriculture R-PVC &amp; uPVC pipes, SWR drainage systems, CPVC plumbing pipes, borewell casing pipes, fittings and ball valves in Ahmedabad, Gujarat.</p>
       <div class="hero-cta">
-        <a href="#products" class="btn btn-primary">Explore products</a>
+        <a href="products.html" class="btn btn-primary">Explore products</a>
         <a href="#" class="btn btn-wa" data-wa="Product catalogue / price enquiry"><svg class="wa-ico"><use href="#wa"/></svg>Enquire on WhatsApp</a>
       </div>
-      <ul class="certs">
-        <li>IS 4985</li><li>IS 13592</li><li>IS 15778</li><li>IS 12818</li><li>ISO certified</li><li>Make in India</li>
-      </ul>
+      <ul class="certs"><li>IS 4985</li><li>IS 13592</li><li>IS 15778</li><li>IS 12818</li><li>ISO certified</li><li>Make in India</li></ul>
     </div>
-
     <div class="reel" id="reel" aria-label="What Glonex Plast does">
       <div class="reel-frames" id="reelFrames"></div>
       <div class="reel-cap"><span class="reel-step" id="reelStep">01</span><span id="reelText">Extrusion</span></div>
@@ -52,8 +50,6 @@
       <ol class="reel-dots" id="reelDots"></ol>
     </div>
   </div>
-
-  <!-- animated pipeline -->
   <div class="flow" aria-hidden="true">
     <svg viewBox="0 0 1200 70" preserveAspectRatio="none">
       <rect x="0" y="22" width="1200" height="26" rx="13" class="pipe"/>
@@ -64,11 +60,24 @@
   </div>
 </section>
 
-<!-- PRODUCT STRIP -->
 <div class="strip" aria-hidden="true"><div class="strip-track" id="strip"></div></div>
 
-<!-- ABOUT -->
-<section class="section" id="about">
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Our brands</p><h2>One manufacturer, five product families</h2></div>
+    <div class="brand-grid" id="brandGrid"></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="sec-head row"><div><p class="eyebrow">Featured products</p><h2>Popular across our ranges</h2></div>
+      <a href="products.html" class="btn btn-outline">View all products →</a></div>
+    <div class="grid" id="grid" data-mode="featured"></div>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap about">
     <div class="about-img">
       <img src="img/factory-building.jpg" alt="Glonex Plast factory, Ahmedabad" loading="lazy">
@@ -78,61 +87,27 @@
       <p class="eyebrow">About us</p>
       <h2>Entrust Quality</h2>
       <p><b>Glonexplast (India) Private Limited</b> is a manufacturer of high-quality polymer piping solutions, committed to delivering reliable, durable, and performance-driven products for a wide range of applications.</p>
-      <p>Our comprehensive product portfolio includes uPVC, CPVC, SWR, Agricultural, Drainage, and Plumbing piping systems, along with a wide range of fittings and accessories. We serve the evolving requirements of residential, commercial, agricultural, and industrial sectors with solutions designed for dependable performance and long-term value.</p>
-      <p>Driven by quality, innovation, and customer satisfaction, we focus on maintaining consistency and precision across our manufacturing processes. Based in Gujarat, Glonexplast is building a strong and dependable distribution network to serve customers across diverse markets.</p>
-      <div class="vm">
-        <div><h3>Our Vision</h3><p>To become a trusted and recognized name in the polymer piping industry by delivering innovative, sustainable, and high-performance solutions that support efficient water management, stronger infrastructure, and a better future.</p></div>
-        <div><h3>Our Mission</h3><p>To manufacture and deliver high-quality piping systems and fittings that combine durability, performance, and value, through consistent quality, advanced manufacturing practices, continuous product development, and customer-focused service.</p></div>
-      </div>
+      <p>Our comprehensive product portfolio includes uPVC, CPVC, SWR, Agricultural, Drainage, and Plumbing piping systems, along with a wide range of fittings and accessories.</p>
+      <div class="hero-cta"><a href="about.html" class="btn btn-outline">More about us →</a><a href="manufacturing.html" class="btn btn-outline">See our plant →</a></div>
     </div>
   </div>
 </section>
-
-<!-- BRANDS -->
-<section class="section alt" id="brands">
-  <div class="wrap">
-    <div class="sec-head"><p class="eyebrow">Our brands</p><h2>One manufacturer, five product families</h2></div>
-    <div class="brand-grid" id="brandGrid"></div>
+<section class="cta-band">
+  <div class="wrap cta-in">
+    <div><h2>Need a quote or a dealer near you?</h2><p>Message our team on WhatsApp with the product and size, and we will get back to you with price and availability.</p></div>
+    <a href="#" class="btn btn-white lg" data-wa="Price and availability enquiry"><svg class="wa-ico"><use href="#wa"/></svg>Enquire on WhatsApp</a>
   </div>
 </section>
-
-<!-- PRODUCTS -->
-<section class="section" id="products">
-  <div class="wrap">
-    <div class="sec-head"><p class="eyebrow">Product range</p><h2>Find the right pipe, fitting or valve</h2>
-      <p class="muted">Tap any product for sizes and details, or send an enquiry straight to our team on WhatsApp.</p></div>
-    <div class="toolbar">
-      <div class="tabs" id="tabs" role="tablist"></div>
-      <input type="search" id="search" placeholder="Search products, e.g. elbow, ball valve" aria-label="Search products">
-    </div>
-    <div class="brand-banner" id="brandBanner"></div>
-    <div class="chips" id="chips"></div>
-    <div class="grid" id="grid"></div>
-    <p class="empty" id="empty" hidden>No products match your search.</p>
-  </div>
-</section>
-
-<!-- MANUFACTURING -->
-<section class="section dark" id="plant">
-  <div class="wrap">
-    <div class="sec-head"><p class="eyebrow">Manufacturing</p><h2>Built with precision in our Ahmedabad plant</h2>
-      <p class="muted">Modern extrusion lines, in-house testing and organised dispatch keep every batch consistent.</p></div>
-    <div class="plant-grid">
-      <figure><img src="img/plant-1.jpg" alt="Extrusion line" loading="lazy"><figcaption>Extrusion lines</figcaption></figure>
-      <figure><img src="img/plant-2.jpg" alt="Quality inspection" loading="lazy"><figcaption>Quality inspection</figcaption></figure>
-      <figure><img src="img/plant-3.jpg" alt="Production floor" loading="lazy"><figcaption>Production floor</figcaption></figure>
-      <figure><img src="img/plant-4.jpg" alt="Packed fittings ready for dispatch" loading="lazy"><figcaption>Packing &amp; dispatch</figcaption></figure>
-      <figure class="wide"><img src="img/team.jpg" alt="Glonex Plast leadership team" loading="lazy"><figcaption>Our team</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT / FOOTER -->
-<footer class="footer" id="contact">
+</main>
+<footer class="footer">
   <div class="wrap foot-in">
     <div>
       <img src="img/logo.jpg" alt="Glonex Plast" class="foot-logo">
       <p class="muted">Manufacturer of Agriculture R-PVC pipes, U-PVC pipes, pipe fittings &amp; ball valves, SWR ring-fit drainage pipes &amp; fittings, C-PVC plumbing pipes &amp; fittings, U-PVC casing pipes for borewell and U-PVC plumbing pipes.</p>
+      <div class="foot-links">
+        <div><h4>Company</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a href="manufacturing.html">Manufacturing</a><a href="contact.html">Contact</a></div>
+        <div><h4>Products</h4><a href="glow-agri.html">Glow-Agri</a><a href="glow-drain.html">Glow Drain</a><a href="glow-aqua.html">Glow-Aqua</a><a href="glow-well.html">Glow-Well</a><a href="upvc-plumbing.html">U-PVC Plumbing</a><a href="products.html">All products</a></div>
+      </div>
     </div>
     <div class="contact-card">
       <h3>Contact us</h3>
@@ -141,13 +116,11 @@
       <a href="#" class="btn btn-wa lg" data-wa="General enquiry"><svg class="wa-ico"><use href="#wa"/></svg>Chat with us on WhatsApp</a>
     </div>
   </div>
-  <div class="wrap foot-bot"><span>© <span id="yr"></span> Glonex Plast (India) Pvt Ltd. All rights reserved.</span><span>Entrust Quality</span></div>
+  <div class="wrap foot-bot"><span>© <span class="yr"></span> Glonex Plast (India) Pvt Ltd. All rights reserved.</span><span>Entrust Quality</span></div>
 </footer>
 
-<!-- Floating WhatsApp -->
 <a href="#" class="fab" data-wa="General enquiry" aria-label="Enquire on WhatsApp"><svg class="wa-ico"><use href="#wa"/></svg></a>
 
-<!-- Product modal -->
 <dialog id="modal" class="modal">
   <button class="x" id="mClose" aria-label="Close">×</button>
   <div class="m-in">

@@ -14,6 +14,7 @@ window.COMPANY = {
 window.BRANDS = [
   {
     id: "agri",
+    page: "glow-agri.html",
     name: "Glow-Agri",
     segment: "Agriculture Piping",
     color: "#0f7d74",
@@ -27,6 +28,7 @@ window.BRANDS = [
   },
   {
     id: "drain",
+    page: "glow-drain.html",
     name: "Glow Drain",
     segment: "SWR Drainage Pipe Solutions",
     color: "#2b3990",
@@ -40,6 +42,7 @@ window.BRANDS = [
   },
   {
     id: "aqua",
+    page: "glow-aqua.html",
     name: "Glow-Aqua",
     segment: "CPVC Plumbing Pipes Solutions",
     color: "#1b8fd2",
@@ -53,6 +56,7 @@ window.BRANDS = [
   },
   {
     id: "well",
+    page: "glow-well.html",
     name: "Glow-Well",
     segment: "U-PVC Casing Pipes for Borewell",
     color: "#5b2c83",
@@ -66,6 +70,7 @@ window.BRANDS = [
   },
   {
     id: "plumb",
+    page: "upvc-plumbing.html",
     name: "U-PVC Plumbing",
     segment: "U-PVC Plumbing Pipes",
     color: "#e8641b",
