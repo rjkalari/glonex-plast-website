@@ -334,3 +334,47 @@ a.c-card:hover{box-shadow:var(--shadow)}
 .contact-grid>*,.c-card div{min-width:0}
 .c-card span{overflow-wrap:anywhere}
 .enq input,.enq select,.enq textarea{width:100%;min-width:0}
+
+/* ===== social + FAQ ===== */
+.social{display:flex;gap:10px}
+.social a{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;transition:transform .15s}
+.social a:hover{transform:translateY(-2px)}
+.social svg{width:20px;height:20px}
+.s-fb{background:#1877f2}
+.s-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.follow{display:flex;align-items:center;gap:14px;margin-top:18px}
+.follow>span{font-size:.85rem;font-weight:600;color:#fff}
+.follow.dark>span{color:var(--ink-2)}
+.c-card .social{margin-left:auto}
+
+.faq{display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:box-shadow .2s}
+.faq details[open]{box-shadow:var(--shadow);border-color:#f3c9ae}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:18px 20px;font-weight:600;font-size:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.fq-n{color:var(--orange);font-weight:800;font-size:.85rem;flex:none}
+.fq-i{margin-left:auto;flex:none;width:28px;height:28px;border-radius:50%;background:var(--bg-alt);position:relative}
+.fq-i::before,.fq-i::after{content:"";position:absolute;left:8px;right:8px;top:13px;height:2px;background:var(--ink-2);border-radius:2px;transition:transform .2s}
+.fq-i::after{transform:rotate(90deg)}
+details[open] .fq-i{background:var(--orange)}
+details[open] .fq-i::before,details[open] .fq-i::after{background:#fff}
+details[open] .fq-i::after{transform:rotate(0)}
+.fq-a{padding:0 20px 20px 54px;color:var(--ink-2);font-size:.94rem}
+.fq-a p{margin:0 0 .8em}
+.fq-a ul{margin:0 0 .8em;padding-left:18px}
+.fq-a li{margin:4px 0}
+.fq-a a:not(.btn){color:var(--orange);text-decoration:none}
+.faq-wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:40px;align-items:start}
+.faq-wrap .sec-head .btn{margin-top:8px}
+.faq-page{display:grid;grid-template-columns:1fr 320px;gap:32px;align-items:start}
+.faq-side{position:sticky;top:90px;background:var(--bg-alt);border-radius:var(--radius);padding:24px;display:grid;gap:12px}
+.faq-side h3{margin:0}
+.faq-side p{margin:0}
+@media (max-width:860px){
+  .faq-wrap,.faq-page{grid-template-columns:1fr}
+  .faq-side{position:static}
+  .fq-a{padding-left:20px}
+  .c-card div{flex:1}
+}
+.c-card .social{flex-direction:row;flex:none}
+.c-card .social a{width:36px;height:36px}

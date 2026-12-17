@@ -3,7 +3,8 @@
 Static multi-page product website for Glonex Plast (India) Pvt Ltd. Content and images come from the company catalogue (23-10-26).
 
 ## Pages
-- `index.html` – Home (animated hero, brands, featured products)
+- `index.html` – Home (animated hero, brands, featured products, FAQ preview)
+- `faq.html` – Frequently asked questions (FAQ text lives in `build/gen.py`, `FAQS`)
 - `about.html`, `manufacturing.html`, `contact.html`
 - `products.html` – all products with filters (`products.html?brand=agri` preselects a range)
 - `glow-agri.html`, `glow-drain.html`, `glow-aqua.html`, `glow-well.html`, `upvc-plumbing.html` – one page per range

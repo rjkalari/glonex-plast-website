@@ -20,6 +20,51 @@ BRANDS = [  # id, page, name, segment, hero image, accent colour
 WA = '<svg class="wa-ico"><use href="#wa"/></svg>'
 
 
+FB_URL = "https://www.facebook.com/profile.php?id=61556512206858"
+IG_URL = "https://www.instagram.com/glonexplast/"
+FB_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.3v2.4H7.4v3.2h2.8V22h3.3Z"/></svg>'
+IG_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.1 8.2c-.1-1.5-.4-2.8-1.5-3.8-1-1.1-2.4-1.4-3.8-1.5-1.5-.1-6-.1-7.6 0-1.5.1-2.8.4-3.8 1.5S3 6.7 2.9 8.2c-.1 1.5-.1 6 0 7.6.1 1.5.4 2.8 1.5 3.8 1.1 1.1 2.4 1.4 3.8 1.5 1.5.1 6 .1 7.6 0 1.5-.1 2.8-.4 3.8-1.5 1.1-1 1.4-2.4 1.5-3.8.1-1.5.1-6 0-7.6Zm-2 9.3c-.3.8-.9 1.4-1.7 1.7-1.2.5-3.9.4-5.4.4s-4.2.1-5.4-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-3.9-.4-5.4s-.1-4.2.4-5.4c.3-.8.9-1.4 1.7-1.7 1.2-.5 3.9-.4 5.4-.4s4.2-.1 5.4.4c.8.3 1.4.9 1.7 1.7.5 1.2.4 3.9.4 5.4s.1 4.2-.4 5.4Z"/></svg>'
+SOCIAL = (f'<div class="social"><a href="{FB_URL}" target="_blank" rel="noopener" aria-label="Glonex Plast on Facebook" class="s-fb">{FB_ICO}</a>'
+          f'<a href="{IG_URL}" target="_blank" rel="noopener" aria-label="Glonex Plast on Instagram" class="s-ig">{IG_ICO}</a></div>')
+
+FAQS = [
+ ("What makes Glonex Plast a reliable choice for piping solutions?",
+  "<p>Glonex Plast combines precision manufacturing, quality-focused production and continuous innovation to deliver dependable polymer piping solutions. Our commitment to durability, consistent performance and customer satisfaction makes us a reliable choice for agricultural, residential, commercial and industrial applications.</p>"),
+ ("What types of pipes and fittings does Glonex Plast manufacture?",
+  '<p>Glonex Plast offers a comprehensive portfolio of piping solutions, including:</p><ul>'
+  '<li><a href="glow-agri.html"><b>Glow-Agri</b></a> – Agricultural R-PVC and uPVC Piping Systems</li>'
+  '<li><a href="glow-aqua.html"><b>Glow-Aqua</b></a> – CPVC Plumbing Pipes &amp; Fittings</li>'
+  '<li><a href="glow-drain.html"><b>Glow Drain</b></a> – SWR Drainage Pipes &amp; Fittings</li>'
+  '<li><a href="glow-well.html"><b>Glow-Well</b></a> – uPVC Borewell Casing Pipes</li>'
+  '<li><a href="upvc-plumbing.html"><b>uPVC Plumbing Pipes</b></a></li>'
+  '<li><a href="products.html"><b>Pipe Fittings &amp; Ball Valves</b></a></li></ul>'),
+ ("Are Glonex Plast products manufactured according to Indian quality standards?",
+  "<p>Our product portfolio follows applicable Indian quality standards, including IS 4985 for agricultural uPVC pipes, IS 13592 for SWR drainage pipes, IS 15778 for CPVC plumbing pipes and IS 12818 for borewell casing pipes. Glonex Plast also maintains an ISO-certified quality management system.</p>"),
+ ("What is the difference between Glonex Plast's CPVC and uPVC plumbing pipes?",
+  "<p>Our Glow-Aqua CPVC piping range is designed for plumbing applications involving hot and cold water distribution, while uPVC plumbing pipes are generally suitable for cold-water supply systems. Product selection should consider operating temperature, pressure requirements and installation conditions.</p>"),
+ ("Why choose Glow-Agri pipes for agricultural applications?",
+  "<p>Glow-Agri piping solutions are developed to support dependable water distribution across agricultural applications. With a focus on durability, consistent quality and efficient water management, they provide practical piping solutions for modern farming requirements.</p>"),
+ ("What are the applications of Glow Drain SWR piping systems?",
+  "<p>Glow Drain SWR (Soil, Waste and Rainwater) piping systems are designed for drainage and wastewater management in residential and commercial buildings. The range includes ring-fit drainage pipes and compatible fittings.</p>"),
+ ("What are Glow-Well borewell casing pipes used for?",
+  "<p>Glow-Well uPVC casing pipes are designed for borewell applications. They help maintain borewell stability and support groundwater extraction systems. The appropriate casing pipe should be selected according to borewell depth and site-specific requirements.</p>"),
+ ("How does Glonex Plast maintain consistent product quality?",
+  "<p>Our manufacturing facility in Ahmedabad incorporates modern extrusion technology, in-house quality inspections and organised production processes. Products undergo quality checks for consistency and precision before packing and dispatch.</p>"),
+ ("How can I become an authorised Glonex Plast dealer or distributor?",
+  '<p>Businesses interested in partnering with Glonex Plast can connect directly with our team. We welcome dealership and distribution enquiries as we continue to expand our distribution network across diverse markets. Contact us to discuss partnership opportunities and commercial requirements.</p>'
+  '<a href="#" class="btn btn-wa sm" data-wa="Dealership / distributorship enquiry"><svg class="wa-ico"><use href="#wa"/></svg>Enquire about dealership</a>'),
+ ("How can I request a product catalogue, quotation or bulk order?",
+  '<p>Customers, dealers, distributors and project professionals can contact Glonex Plast directly for product information, availability, quotations and bulk purchase enquiries. Share your required product category, size and quantity with our team for further assistance.</p>'
+  '<a href="#" class="btn btn-wa sm" data-wa="Catalogue / quotation / bulk order">' + '<svg class="wa-ico"><use href="#wa"/></svg>Request a quote on WhatsApp</a>'),
+]
+
+
+def faq_list(items, start=1):
+    return '<div class="faq">' + "".join(
+        f'<details{" open" if i == start and start == 1 else ""}><summary><span class="fq-n">{i:02d}</span>{q}<span class="fq-i"></span></summary><div class="fq-a">{a}</div></details>'
+        for i, (q, a) in enumerate(items, start)) + "</div>"
+
+
 def head(title, desc):
     return f"""<!doctype html>
 <html lang="en">
@@ -55,6 +100,7 @@ def header(active):
         <div class="dd-menu"><a href="products.html" class="all"><b>All products</b></a>{sub}</div>
       </div>
       {link("manufacturing.html", "Manufacturing", "plant")}
+      {link("faq.html", "FAQs", "faq")}
       {link("contact.html", "Contact", "contact")}
     </nav>
     <a class="btn btn-wa sm nav-cta" data-wa="General enquiry" href="#">{WA}WhatsApp</a>
@@ -96,8 +142,9 @@ FOOTER = f"""<footer class="footer">
     <div>
       <img src="img/logo.jpg" alt="Glonex Plast" class="foot-logo">
       <p class="muted">Manufacturer of Agriculture R-PVC pipes, U-PVC pipes, pipe fittings &amp; ball valves, SWR ring-fit drainage pipes &amp; fittings, C-PVC plumbing pipes &amp; fittings, U-PVC casing pipes for borewell and U-PVC plumbing pipes.</p>
+      <div class="follow"><span>Follow us</span>{SOCIAL}</div>
       <div class="foot-links">
-        <div><h4>Company</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a href="manufacturing.html">Manufacturing</a><a href="contact.html">Contact</a></div>
+        <div><h4>Company</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a href="manufacturing.html">Manufacturing</a><a href="faq.html">FAQs</a><a href="contact.html">Contact</a></div>
         <div><h4>Products</h4>{"".join(f'<a href="{p}">{n}</a>' for _, p, n, *_ in BRANDS)}<a href="products.html">All products</a></div>
       </div>
     </div>
@@ -203,6 +250,14 @@ home = f"""<section class="hero">
       <p>Our comprehensive product portfolio includes uPVC, CPVC, SWR, Agricultural, Drainage, and Plumbing piping systems, along with a wide range of fittings and accessories.</p>
       <div class="hero-cta"><a href="about.html" class="btn btn-outline">More about us →</a><a href="manufacturing.html" class="btn btn-outline">See our plant →</a></div>
     </div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="wrap faq-wrap">
+    <div class="sec-head"><p class="eyebrow">Frequently asked questions</p><h2>Everything you need to know</h2>
+      <p class="muted">About Glonex Plast &amp; our piping solutions.</p>
+      <a href="faq.html" class="btn btn-outline">See all FAQs →</a></div>
+    """ + faq_list(FAQS[:4]) + """
   </div>
 </section>
 """ + CTA_BAND
@@ -353,6 +408,7 @@ contact = page_hero("Contact", "Talk to our team",
       <a class="c-card" href="tel:+919887992005"><span class="ic">☎</span><div><b>Call us</b><span>+91 98879 92005</span></div></a>
       <a class="c-card" href="mailto:glonexplast2509@gmail.com"><span class="ic">✉</span><div><b>Email</b><span>glonexplast2509@gmail.com</span></div></a>
       <div class="c-card"><span class="ic">⌂</span><div><b>Factory</b><span>Plot No.45, Swapnil Industrial Park 2, Indore Ahmedabad Highway, Kuha, Ahmedabad - 382433, Gujarat, India</span></div></div>
+      <div class="c-card"><span class="ic">★</span><div><b>Follow us</b><span>Facebook &amp; Instagram</span></div>{SOCIAL}</div>
     </div>
     <form class="enq" id="enqForm">
       <h2>Send an enquiry on WhatsApp</h2>
@@ -374,3 +430,22 @@ contact = page_hero("Contact", "Talk to our team",
 </section>
 """
 page("contact.html", "contact", "Contact | Glonex Plast", "Contact Glonex Plast (India) Pvt Ltd, Kuha, Ahmedabad. WhatsApp +91 98879 92005.", contact)
+
+# ---------------- FAQ ----------------
+faq = page_hero("FAQs", "Frequently Asked Questions",
+                "Everything you need to know about Glonex Plast &amp; our piping solutions.",
+                crumbs=[("Home", "index.html"), ("FAQs", None)]) + f"""
+<section class="section tight">
+  <div class="wrap faq-page">
+    {faq_list(FAQS)}
+    <aside class="faq-side">
+      <h3>Still have a question?</h3>
+      <p class="muted">Message our team with the product, size and quantity you need.</p>
+      <a href="#" class="btn btn-wa block" data-wa="Question about Glonex Plast products">{WA}Ask on WhatsApp</a>
+      <a href="contact.html" class="btn btn-outline block">Contact page</a>
+      <div class="follow dark"><span>Follow us</span>{SOCIAL}</div>
+    </aside>
+  </div>
+</section>
+""" + CTA_BAND
+page("faq.html", "faq", "FAQs | Glonex Plast", "Frequently asked questions about Glonex Plast pipes, fittings, standards, dealership and bulk orders.", faq)
